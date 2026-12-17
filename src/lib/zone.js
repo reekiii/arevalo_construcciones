@@ -1,4 +1,4 @@
-// Zona de trabajo de Arévalo Construcciones.
+// Zona de trabajo de Construcciones y Reformas Arévalo.
 // Códigos postales aceptados: provincia de Tarragona (43xxx) y de Barcelona (08xxx).
 // Para ampliar/reducir la zona, cambia esta lista.
 export const ALLOWED_CP_PREFIXES = ['43', '08'];

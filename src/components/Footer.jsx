@@ -14,7 +14,7 @@ function Footer() {
           <div className="md:col-span-1 flex flex-col items-center md:items-start">
             <div className="flex items-center mb-4">
               <span className="font-heading font-extrabold text-xl tracking-wider uppercase mr-2 text-white">Arévalo</span>
-              <span className="font-heading text-xs text-brand-accent tracking-[0.2em] uppercase font-bold">Construcciones</span>
+              <span className="font-heading text-xs text-brand-accent tracking-[0.15em] uppercase font-bold">Construcciones y Reformas</span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed mb-4 max-w-xs">
               {t('footer_desc')}
@@ -128,7 +128,7 @@ function Footer() {
         </div>
 
         <div className="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 text-center md:text-left gap-4">
-          <p>&copy; {new Date().getFullYear()} Arévalo Construcciones. Todos los derechos reservados.</p>
+          <p>&copy; {new Date().getFullYear()} Construcciones y Reformas Arévalo. Todos los derechos reservados.</p>
           <p className="text-gray-400">
             {t('footer_credits')}{' '}
             <a 

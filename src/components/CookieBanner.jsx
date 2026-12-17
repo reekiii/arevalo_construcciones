@@ -117,7 +117,7 @@ function CookieBanner() {
                     {t('cookie_modal_title')}
                   </h3>
                   <p className="text-xs text-brand-accent font-heading font-bold uppercase tracking-wider">
-                    Arévalo Construcciones
+                    Construcciones y Reformas Arévalo
                   </p>
                 </div>
               </div>

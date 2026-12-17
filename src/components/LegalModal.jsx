@@ -79,8 +79,8 @@ function LegalModal() {
                 </h3>
                 <p className="text-stone-500 text-xs">
                   {isEs 
-                    ? 'Información detallada sobre el tratamiento de datos personales en Arévalo Construcciones.' 
-                    : 'Informació detallada sobre el tractament de dades personals a Arévalo Construcciones.'}
+                    ? 'Información detallada sobre el tratamiento de datos personales en Construcciones y Reformas Arévalo.' 
+                    : 'Informació detallada sobre el tractament de dades personals a Construcciones y Reformas Arévalo.'}
                 </p>
               </div>
 
@@ -91,7 +91,7 @@ function LegalModal() {
                 </h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 font-mono text-xs">
                   <p><strong>{isEs ? 'Titular:' : 'Titular:'}</strong> Javier Arévalo Pizarro</p>
-                  <p><strong>{isEs ? 'Nombre Comercial:' : 'Nom Comercial:'}</strong> Arévalo Construcciones</p>
+                  <p><strong>{isEs ? 'Nombre Comercial:' : 'Nom Comercial:'}</strong> Construcciones y Reformas Arévalo</p>
                   <p><strong>{isEs ? 'NIF:' : 'NIF:'}</strong> 49500348R</p>
                   <p><strong>{isEs ? 'Teléfono / WhatsApp:' : 'Telèfon / WhatsApp:'}</strong> 622 03 27 04</p>
                   <p className="sm:col-span-2"><strong>{isEs ? 'Domicilio fiscal:' : 'Domicili fiscal:'}</strong> Camí de Mas d'en Gual, 43700 El Vendrell (Tarragona)</p>
@@ -173,8 +173,8 @@ function LegalModal() {
                 </h4>
                 <p className="text-gray-800">
                   {isEs
-                    ? 'Usted tiene derecho a obtener confirmación sobre si en Arévalo Construcciones estamos tratando sus datos personales y a ejercitar los derechos reconocidos por el RGPD y la LOPDGDD:'
-                    : 'Vostè té dret a obtenir confirmació sobre si a Arévalo Construcciones estem tractant les seves dades personals i a exercitar els drets reconeguts pel RGPD i la LOPDGDD:'}
+                    ? 'Usted tiene derecho a obtener confirmación sobre si en Construcciones y Reformas Arévalo estamos tratando sus datos personales y a ejercitar los derechos reconocidos por el RGPD y la LOPDGDD:'
+                    : 'Vostè té dret a obtenir confirmació sobre si a Construcciones y Reformas Arévalo estem tractant les seves dades personals i a exercitar els drets reconeguts pel RGPD i la LOPDGDD:'}
                 </p>
                 <p className="font-semibold text-gray-800">
                   {isEs
@@ -206,7 +206,7 @@ function LegalModal() {
 
               <div className="bg-stone-50 border border-stone-300 p-4 space-y-1.5 font-mono text-xs">
                 <p><strong>{isEs ? 'Titular del portal:' : 'Titular del portal:'}</strong> Javier Arévalo Pizarro</p>
-                <p><strong>{isEs ? 'Nombre Comercial:' : 'Nom Comercial:'}</strong> Arévalo Construcciones</p>
+                <p><strong>{isEs ? 'Nombre Comercial:' : 'Nom Comercial:'}</strong> Construcciones y Reformas Arévalo</p>
                 <p><strong>{isEs ? 'NIF:' : 'NIF:'}</strong> 49500348R</p>
                 <p><strong>{isEs ? 'Domicilio fiscal:' : 'Domicili fiscal:'}</strong> Camí de Mas d'en Gual, 43700 El Vendrell (Tarragona)</p>
                 <p><strong>{isEs ? 'Teléfono:' : 'Telèfon:'}</strong> 622 03 27 04</p>
@@ -231,13 +231,13 @@ function LegalModal() {
               </h4>
               <p>
                 {isEs
-                  ? 'Arévalo Construcciones no se hace responsable de la legalidad de otros sitios web de terceros desde los que pueda accederse al portal. Tampoco responde por la legalidad de otros sitios web de terceros que pudieran estar vinculados o enlazados desde este portal.'
-                  : "Arévalo Construcciones no es fa responsable de la legalitat d'altres llocs web de tercers des dels quals es pugui accedir al portal. Tampoc respon per la legalitat d'altres llocs web de tercers que poguessin estar vinculats o enllaçats des d'aquest portal."}
+                  ? 'Construcciones y Reformas Arévalo no se hace responsable de la legalidad de otros sitios web de terceros desde los que pueda accederse al portal. Tampoco responde por la legalidad de otros sitios web de terceros que pudieran estar vinculados o enlazados desde este portal.'
+                  : "Construcciones y Reformas Arévalo no es fa responsable de la legalitat d'altres llocs web de tercers des dels quals es pugui accedir al portal. Tampoc respon per la legalitat d'altres llocs web de tercers que poguessin estar vinculats o enllaçats des d'aquest portal."}
               </p>
               <p>
                 {isEs
-                  ? 'Arévalo Construcciones se reserva el derecho a realizar cambios en el sitio web sin previo aviso, al objeto de mantener actualizada su información, añadiendo, modificando, corrigiendo o eliminando los contenidos publicados o el diseño del portal.'
-                  : "Arévalo Construcciones es reserva el dret a realitzar canvis en el lloc web sense previ avís, a fi de mantenir actualitzada la seva informació, afegint, modificant, corregint o eliminant els continguts publicats o el disseny del portal."}
+                  ? 'Construcciones y Reformas Arévalo se reserva el derecho a realizar cambios en el sitio web sin previo aviso, al objeto de mantener actualizada su información, añadiendo, modificando, corrigiendo o eliminando los contenidos publicados o el diseño del portal.'
+                  : "Construcciones y Reformas Arévalo es reserva el dret a realitzar canvis en el lloc web sense previ avís, a fi de mantenir actualitzada la seva informació, afegint, modificant, corregint o eliminant els continguts publicats o el disseny del portal."}
               </p>
 
               <h4 className="text-base font-heading font-bold text-brand-blue pt-2">
@@ -265,7 +265,7 @@ function LegalModal() {
         {/* Footer del Modal */}
         <div className="bg-stone-100 border-t border-stone-300 p-4 flex items-center justify-between">
           <span className="text-[11px] text-stone-500 font-medium">
-            Arévalo Construcciones · NIF: 49500348R · El Vendrell
+            Construcciones y Reformas Arévalo · NIF: 49500348R · El Vendrell
           </span>
           <button
             onClick={() => setIsOpen(false)}

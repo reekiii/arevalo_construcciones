@@ -6,12 +6,12 @@ import { trackPageView } from '../lib/analytics.js';
 
 const NOT_FOUND = {
   es: {
-    title: '404 - Página no encontrada | Arévalo Construcciones',
-    desc: 'La página que buscas no existe o se ha movido. Vuelve al inicio de Arévalo Construcciones en El Vendrell.'
+    title: '404 - Página no encontrada | Construcciones y Reformas Arévalo',
+    desc: 'La página que buscas no existe o se ha movido. Vuelve al inicio de Construcciones y Reformas Arévalo en El Vendrell.'
   },
   ca: {
-    title: '404 - Pàgina no trobada | Arévalo Construcciones',
-    desc: "La pàgina que busques no existeix o s'ha mogut. Torna a l'inici d'Arévalo Construcciones a El Vendrell."
+    title: '404 - Pàgina no trobada | Construcciones y Reformas Arévalo',
+    desc: "La pàgina que busques no existeix o s'ha mogut. Torna a l'inici de Construcciones y Reformas Arévalo a El Vendrell."
   }
 };
 

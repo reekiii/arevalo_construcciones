@@ -180,13 +180,13 @@ export default function ZoneGate() {
             </h2>
             <p className="text-sm text-gray-700 leading-relaxed mb-3">
               {ca
-                ? 'Arévalo Construcciones és una empresa familiar del Vendrell (Tarragona). Només fem obres a Catalunya: Baix Penedès, Garraf, Alt Penedès, Camp de Tarragona i província de Barcelona.'
-                : 'Arévalo Construcciones es una empresa familiar de El Vendrell (Tarragona). Solo hacemos obras en Cataluña: Baix Penedès, Garraf, Alt Penedès, Camp de Tarragona y provincia de Barcelona.'}
+                ? 'Construcciones y Reformas Arévalo és una empresa familiar del Vendrell (Tarragona). Només fem obres a Catalunya: Baix Penedès, Garraf, Alt Penedès, Camp de Tarragona i província de Barcelona.'
+                : 'Construcciones y Reformas Arévalo es una empresa familiar de El Vendrell (Tarragona). Solo hacemos obras en Cataluña: Baix Penedès, Garraf, Alt Penedès, Camp de Tarragona y provincia de Barcelona.'}
             </p>
             <p className="text-xs text-stone-500 leading-relaxed mb-5">
               {ca
-                ? 'No tenim cap relació amb el municipi d’Arévalo (Àvila). Arévalo és el cognom de la família.'
-                : 'No tenemos relación con el municipio de Arévalo (Ávila). Arévalo es el apellido de la familia.'}
+                ? 'Introdueix el codi postal de l’obra encara que visquis fora de la zona.'
+                : 'Introduce el código postal de la obra aunque vivas fuera de la zona.'}
             </p>
             <div className="flex flex-col-reverse sm:flex-row gap-2">
               <button

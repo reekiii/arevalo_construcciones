@@ -85,8 +85,8 @@ export default function ZonasSection() {
               </h3>
               <p className="text-sm text-gray-700 leading-relaxed mb-4">
                 {ca
-                  ? 'Arévalo és el cognom de la família. No tenim relació amb el municipi d’Arévalo (Àvila) ni treballem a Madrid ni a Castella i Lleó.'
-                  : 'Arévalo es el apellido de la familia. No tenemos relación con el municipio de Arévalo (Ávila) ni trabajamos en Madrid ni en Castilla y León.'}
+                  ? 'En Javier Arévalo es desplaça des del Vendrell per valorar la teva obra.'
+                  : 'Javier Arévalo se desplaza desde El Vendrell para valorar tu obra.'}
               </p>
               <div className="flex flex-wrap gap-1.5 mb-6">
                 {comarcas.map((c) => (

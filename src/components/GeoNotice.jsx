@@ -83,8 +83,8 @@ export default function GeoNotice() {
             {ca ? 'Sembla que ens visites des de fora de Catalunya. ' : 'Parece que nos visitas desde fuera de Cataluña. '}
           </strong>
           {ca
-            ? 'Arévalo Construcciones és una empresa del Vendrell (Tarragona) i només fa obres a Catalunya. No tenim relació amb el municipi d’Arévalo (Àvila).'
-            : 'Arévalo Construcciones es una empresa de El Vendrell (Tarragona) y solo hace obras en Cataluña. No tenemos relación con el municipio de Arévalo (Ávila).'}
+            ? 'Construcciones y Reformas Arévalo és una empresa del Vendrell (Tarragona) i només fa obres a Catalunya.'
+            : 'Construcciones y Reformas Arévalo es una empresa de El Vendrell (Tarragona) y solo hace obras en Cataluña.'}
         </p>
         <button
           type="button"

@@ -42,7 +42,7 @@ function Navbar() {
           <Link to={lp('/')} className="flex-shrink-0 flex items-center group">
             <img 
               src="/Logo.jpg" 
-              alt="Arévalo Construcciones Logo" 
+              alt="Construcciones y Reformas Arévalo Logo" 
               className="h-11 sm:h-16 w-auto mr-2.5 sm:mr-3.5 rounded-none shadow-sm group-hover:scale-105 transition-transform" 
               onError={(e) => { e.target.style.display = 'none'; }} 
             />
@@ -50,8 +50,8 @@ function Navbar() {
               <span className="font-heading font-extrabold text-xl sm:text-2xl text-brand-blue leading-tight tracking-tight uppercase group-hover:text-brand-blue-light transition-colors">
                 Arévalo
               </span>
-              <span className="font-heading font-bold text-[10px] sm:text-xs text-brand-accent tracking-[0.2em] sm:tracking-[0.25em] uppercase mt-0.5">
-                Construcciones
+              <span className="font-heading font-bold text-[10px] sm:text-xs text-brand-accent tracking-[0.08em] sm:tracking-[0.15em] uppercase mt-0.5">
+                Construcciones y Reformas
               </span>
             </div>
           </Link>
@@ -116,7 +116,7 @@ function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-400 hover:text-[#E4405F] transition-colors p-1 flex items-center"
-              aria-label="Instagram Arévalo Construcciones"
+              aria-label="Instagram Construcciones y Reformas Arévalo"
               title="Instagram: @construcciones_arevalo_"
             >
               <svg className="w-5 h-5 fill-currentColor" viewBox="0 0 24 24">
@@ -130,7 +130,7 @@ function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-400 hover:text-black transition-colors p-1 flex items-center"
-              aria-label="TikTok Arévalo Construcciones"
+              aria-label="TikTok Construcciones y Reformas Arévalo"
               title="TikTok: @construcciones_arevalo"
             >
               <svg className="w-5 h-5 fill-currentColor" viewBox="0 0 24 24">

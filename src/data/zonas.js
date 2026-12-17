@@ -1,4 +1,4 @@
-// Municipios donde trabaja Arévalo Construcciones (solo Cataluña).
+// Municipios donde trabaja Construcciones y Reformas Arévalo (solo Cataluña).
 // Se usa en la web (páginas /zonas/:slug) y en el prerender SEO (scripts/generate-routes.js).
 // Los tiempos de desplazamiento son aproximados desde El Vendrell.
 
@@ -253,12 +253,12 @@ export const getZona = (slug) => ZONAS.find((z) => z.slug === slug);
 export const zonaSeo = (zona, lang) => {
   if (lang === 'ca') {
     return {
-      title: `Reformes a ${zona.nameCa} (${zona.comarca}) | Arévalo Construcciones`,
+      title: `Reformes a ${zona.nameCa} (${zona.comarca}) | Construcciones y Reformas Arévalo`,
       desc: `Paletes i reformes a ${zona.nameCa}: banys, cuines, terres i reformes integrals. Empresa familiar del Vendrell, visita i pressupost gratuïts. Només treballem a Catalunya.`
     };
   }
   return {
-    title: `Reformas en ${zona.name} (${zona.comarca}) | Arévalo Construcciones`,
+    title: `Reformas en ${zona.name} (${zona.comarca}) | Construcciones y Reformas Arévalo`,
     desc: `Albañiles y reformas en ${zona.name}: baños, cocinas, suelos y reformas integrales. Empresa familiar de El Vendrell, visita y presupuesto gratis. Solo trabajamos en Cataluña.`
   };
 };

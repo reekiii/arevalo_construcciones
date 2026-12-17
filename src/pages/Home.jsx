@@ -17,7 +17,7 @@ function Home() {
         <div className="absolute inset-0">
           <img
             src="/fondohero.jpeg"
-            alt="Obra y piscina Arévalo Construcciones"
+            alt="Obra y piscina Construcciones y Reformas Arévalo"
             className="w-full h-full object-cover opacity-65 scale-105 transform hover:scale-100 transition-transform duration-1000"
             onError={(e) => {
               e.target.src = "/13.jpeg";
@@ -163,7 +163,7 @@ function Home() {
               <div className="relative overflow-hidden rounded-none shadow-xl transform hover:scale-[1.01] transition duration-500 border border-stone-300 aspect-[3/4] bg-stone-900">
                 <img
                   src="/22.jpeg"
-                  alt="Restauración de fachada y rehabilitación en Baix Penedès - Arévalo Construcciones"
+                  alt="Restauración de fachada y rehabilitación en Baix Penedès - Construcciones y Reformas Arévalo"
                   loading="lazy"
                   className="w-full h-full object-cover object-center rounded-none block"
                 />
@@ -171,7 +171,7 @@ function Home() {
               <div className="relative overflow-hidden rounded-none shadow-xl transform hover:scale-[1.01] transition duration-500 mt-6 sm:mt-8 md:mt-10 border border-stone-300 aspect-[3/4] bg-stone-900">
                 <img
                   src="/11.jpeg"
-                  alt="Reforma de baño moderno con plato de ducha en El Vendrell - Arévalo Construcciones"
+                  alt="Reforma de baño moderno con plato de ducha en El Vendrell - Construcciones y Reformas Arévalo"
                   loading="lazy"
                   className="w-full h-full object-cover object-center rounded-none block"
                 />

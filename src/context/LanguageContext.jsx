@@ -13,10 +13,10 @@ const translations = {
     nav_zones_short: "Zonas",
 
     // Hero
-    hero_tagline: "Arévalo Construcciones",
+    hero_tagline: "Construcciones y Reformas Arévalo",
     hero_title: "Reformas y construcción en El Vendrell y el Baix Penedès",
     hero_desc:
-      "Materializamos tus grandes ideas: desde pequeñas reformas hasta grandes obras de nueva construcción. En Arévalo Construcciones ofrecemos un servicio integral, transparente y de máxima calidad adaptado a tus necesidades y presupuesto.",
+      "Materializamos tus grandes ideas: desde pequeñas reformas hasta grandes obras de nueva construcción. En Construcciones y Reformas Arévalo ofrecemos un servicio integral, transparente y de máxima calidad adaptado a tus necesidades y presupuesto.",
     hero_area_badge: "Solo trabajamos en Cataluña: El Vendrell · Baix Penedès · Garraf · Tarragona",
     hero_btn_quote: "Solicitar Presupuesto",
     hero_btn_services: "Ver Servicios",
@@ -54,7 +54,7 @@ const translations = {
     // Quienes Somos Home
     about_title: "Tu proyecto, en las mejores manos.",
     about_p1:
-      "Con una sólida tradición familiar que abarca 3 generaciones de albañiles, en Arévalo Construcciones convertimos cualquier proyecto en un espacio de calidad. Empecé en el oficio con solo 15 años aprendiendo de mi padre y mi abuelo: para nosotros ver los resultados de una obra impecable y a los clientes satisfechos no tiene precio.",
+      "Con una sólida tradición familiar que abarca 3 generaciones de albañiles, en Construcciones y Reformas Arévalo convertimos cualquier proyecto en un espacio de calidad. Empecé en el oficio con solo 15 años aprendiendo de mi padre y mi abuelo: para nosotros ver los resultados de una obra impecable y a los clientes satisfechos no tiene precio.",
     about_p2:
       "Nos encargamos de absolutamente todo, coordinando todos los oficios y gestionando plazos para que tú no tengas que preocuparte por nada. Realizamos desde reformas de baños y cocinas hasta reformas integrales, suelos, terrazas y proyectos de obra nueva.",
     about_check1: "Presupuestos detallados y transparentes partida por partida",
@@ -118,7 +118,7 @@ const translations = {
     we_title: "3ª Generación de Albañiles",
     we_subtitle: "Pasión por el oficio bien hecho desde los 15 años",
     we_desc:
-      "En Arévalo Construcciones el oficio lo llevamos en la sangre. Mi padre y mi abuelo eran albañiles y empecé con 15 años en la obra. Para mí es uno de los trabajos más satisfactorios: ver los resultados y los clientes contentos no tiene precio.",
+      "En Construcciones y Reformas Arévalo el oficio lo llevamos en la sangre. Mi padre y mi abuelo eran albañiles y empecé con 15 años en la obra. Para mí es uno de los trabajos más satisfactorios: ver los resultados y los clientes contentos no tiene precio.",
     we_c1_title: "Presupuesto Cerrado y Transparente",
     we_c1_desc:
       "Detallamos muy bien cada faena en el presupuesto para que no haya dudas. Sabemos que la confianza se gana con claridad: si surge cualquier imprevisto se comenta y valora contigo antes de ejecutarlo.",
@@ -136,7 +136,7 @@ const translations = {
     contact_title: "Hablemos de tu proyecto",
     contact_hero_badge: "Atención Directa y Personalizada",
     contact_desc:
-      "En Arévalo Construcciones te atendemos de forma directa y cercana, de profesional a cliente, sin intermediarios ni comerciales. Visita y presupuesto 100% gratuito y sin compromiso.",
+      "En Construcciones y Reformas Arévalo te atendemos de forma directa y cercana, de profesional a cliente, sin intermediarios ni comerciales. Visita y presupuesto 100% gratuito y sin compromiso.",
     contact_wa_title: "Canal Preferente: WhatsApp Directo",
     contact_wa_tag: "Respuesta rápida",
     contact_wa_desc:
@@ -211,10 +211,10 @@ const translations = {
     nav_zones_short: "Zones",
 
     // Hero
-    hero_tagline: "Arévalo Construcciones",
+    hero_tagline: "Construcciones y Reformas Arévalo",
     hero_title: "Reformes i construcció al Vendrell i el Baix Penedès",
     hero_desc:
-      "Fem realitat les teves grans idees: des de petites reformes fins a grans obres de nova construcció. A Arévalo Construcciones oferim un servei integral, transparent i de màxima qualitat adaptat a les teves necessitats i pressupost.",
+      "Fem realitat les teves grans idees: des de petites reformes fins a grans obres de nova construcció. A Construcciones y Reformas Arévalo oferim un servei integral, transparent i de màxima qualitat adaptat a les teves necessitats i pressupost.",
     hero_area_badge: "Només treballem a Catalunya: El Vendrell · Baix Penedès · Garraf · Tarragona",
     hero_btn_quote: "Sol·licitar Pressupost",
     hero_btn_services: "Veure Serveis",
@@ -252,7 +252,7 @@ const translations = {
     // Quienes Somos Home
     about_title: "El teu projecte, en les millors mans.",
     about_p1:
-      "Amb una sòlida tradició familiar que abasta 3 generacions de paletes, a Arévalo Construcciones convertim qualsevol projecte en un espai de qualitat. Vaig començar a l'ofici amb només 15 anys aprenent del meu pare i el meu avi: per a nosaltres veure els resultats d'una obra impecable i els clients satisfets no té preu.",
+      "Amb una sòlida tradició familiar que abasta 3 generacions de paletes, a Construcciones y Reformas Arévalo convertim qualsevol projecte en un espai de qualitat. Vaig començar a l'ofici amb només 15 anys aprenent del meu pare i el meu avi: per a nosaltres veure els resultats d'una obra impecable i els clients satisfets no té preu.",
     about_p2:
       "Ens encarreguem d'absolutament tot, coordinant tots els oficis i gestionant terminis perquè no t'hagis de preocupar de res. Realitzem des de reformes de banys i cuines fins a reformes integrals, terres, terrasses i projectes d'obra nova.",
     about_check1: "Pressupostos detallats i transparents partida per partida",
@@ -316,7 +316,7 @@ const translations = {
     we_title: "3a Generació de Paletes",
     we_subtitle: "Passió per l'ofici ben fet des dels 15 anys",
     we_desc:
-      "A Arévalo Construcciones l'ofici el portem a la sang. El meu pare i el meu avi eren paletes i vaig començar amb 15 anys a l'obra. Per a mi és un dels treballs més satisfactoris: veure els resultats i els clients contents no té preu.",
+      "A Construcciones y Reformas Arévalo l'ofici el portem a la sang. El meu pare i el meu avi eren paletes i vaig començar amb 15 anys a l'obra. Per a mi és un dels treballs més satisfactoris: veure els resultats i els clients contents no té preu.",
     we_c1_title: "Pressupost Tancat i Transparent",
     we_c1_desc:
       "Detallem molt bé cada feina en el pressupost perquè no hi hagi dubtes. Sabem que la confiança es guanya amb claredat: si sorgeix qualsevol imprevist es comenta i es valora amb tu abans d'executar-lo.",
@@ -334,7 +334,7 @@ const translations = {
     contact_title: "Parlem del teu projecte",
     contact_hero_badge: "Atenció Directa i Personalitzada",
     contact_desc:
-      "A Arévalo Construcciones t'atenem de manera directa i propera, de professional a client, sense intermediaris ni comercials. Visita i pressupost 100% gratuït i sense compromís.",
+      "A Construcciones y Reformas Arévalo t'atenem de manera directa i propera, de professional a client, sense intermediaris ni comercials. Visita i pressupost 100% gratuït i sense compromís.",
     contact_wa_title: "Canal Preferent: WhatsApp Directe",
     contact_wa_tag: "Resposta ràpida",
     contact_wa_desc:

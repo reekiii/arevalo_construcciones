@@ -66,7 +66,7 @@ function Servicios() {
                 <div className="relative h-64 sm:h-72 overflow-hidden bg-stone-900">
                   <img 
                     src={srv.img} 
-                    alt={`${srv.title} - Arévalo Construcciones El Vendrell`} 
+                    alt={`${srv.title} - Construcciones y Reformas Arévalo`} 
                     loading="lazy"
                     className="w-full h-full object-cover object-center transform group-hover:scale-105 transition duration-700"
                   />
