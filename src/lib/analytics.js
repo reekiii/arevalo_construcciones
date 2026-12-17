@@ -27,6 +27,8 @@ function loadGA() {
   window.gtag = function gtag() {
     window.dataLayer.push(arguments);
   };
+  // Desactivar la vista automática antes de inicializar la etiqueta.
+  window.gtag('set', { send_page_view: false });
   window.gtag('js', new Date());
   // send_page_view false: las páginas vistas se envían a mano en cada cambio de ruta (SPA)
   window.gtag('config', GA_ID, { anonymize_ip: true, send_page_view: false });
