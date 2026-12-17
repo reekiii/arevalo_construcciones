@@ -1,5 +1,5 @@
 // Google Analytics 4, solo si el visitante acepta las cookies de análisis.
-// El ID se configura en Vercel como variable de entorno VITE_GA_ID (p. ej. G-XXXXXXXXXX).
+// VITE_GA_ID se define en .env.production y puede sobrescribirse en Vercel.
 // Sin ID no se carga nada.
 
 const GA_ID = import.meta.env.VITE_GA_ID || '';
@@ -40,6 +40,7 @@ export function syncConsent() {
   if (!GA_ID) return;
   if (hasAnalyticsConsent()) {
     loadGA();
+    window[`ga-disable-${GA_ID}`] = false;
   } else if (loaded) {
     window[`ga-disable-${GA_ID}`] = true;
   }
